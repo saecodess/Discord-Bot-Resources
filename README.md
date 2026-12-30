@@ -150,6 +150,7 @@ A curated list of resources for building production-grade Discord bots.
 | [Koyeb](https://www.koyeb.com/) | Serverless-friendly, solid free tier. Great for Lavalink. | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
 | [Heroku](https://www.heroku.com/) | Classic PaaS, reliable, Procfile-based. No free tier anymore. | ![Paid](https://img.shields.io/badge/PAID-ED4245?style=flat-square) |
 | [DigitalOcean App Platform](https://www.digitalocean.com/products/app-platform) | Simple container deployment with auto-scaling. | ![Paid](https://img.shields.io/badge/PAID-ED4245?style=flat-square) |
+| [ACLClouds](https://aclclouds.com/en/bots) | Bot host with live console and Git import. Free plan: 1 Node.js or Python bot, 315 MB RAM, renewed by hand every 4 days. | ![Freemium](https://img.shields.io/badge/FREEMIUM-FEE75C?style=flat-square&labelColor=333) |
 
 </details>
 
