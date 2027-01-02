@@ -59,6 +59,7 @@ A curated list of resources for building production-grade Discord bots.
 | [slash-create](https://slash-create.js.org/) | Standalone library purely for slash commands and interactions. Framework-agnostic. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [commandkit](https://commandkit.js.org/) | Next.js-style file routing for commands and events in discord.js v14. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 | [discord-akairo](https://github.com/discord-akairo/discord-akairo) | Highly customizable command handler for discord.js with advanced argument parsing. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
+| [@someone and @everyone](https://at.js.org/) | A typed client and a class-based framework for commands, buttons and modals. Runs serverless or over the gateway. | ![OSS](https://img.shields.io/badge/OSS-5865F2?style=flat-square) |
 
 </details>
 
